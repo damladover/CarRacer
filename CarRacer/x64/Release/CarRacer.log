@@ -1,0 +1,3 @@
+﻿  CarRacer.cpp
+CarRacer.obj : error LNK2001: çözümlenmemiş dış sembol __imp_al_init_primitives_addon
+C:\Users\LENOVO\source\repos\CarRacer\x64\Release\CarRacer.exe : fatal error LNK1120: 1 çözümlenmemiş dışlar
